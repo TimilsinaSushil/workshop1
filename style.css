@@ -1,0 +1,73 @@
+* {
+	font-size: 20px;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	padding: 20px;
+}
+
+section {
+	color:red;
+	/*border: 2px dotted;*/
+	padding-left:100px ;
+	margin-bottom: 20px;
+}
+
+section.portfolio {
+	text-align: center;
+	background-color: whitesmoke;
+}
+
+article {
+	display: inline-block; 
+	width: 20%;
+	margin: 1%;
+	background: #f3f3f3;
+	padding: 10px;
+	border-radius: 5px;
+	vertical-align: top;
+}
+
+#about {
+	background-color: grey;
+	min-height: 400px;
+}
+
+#contact {
+	background-color: grey;
+	min-height: 400px;
+}
+
+
+.link {
+	color: skyblue;
+}
+
+figure {
+	margin: 0;
+}
+
+figure img {
+	width: 100%;
+	height: auto;
+	border-radius: 5px;
+}
+
+figcaption {
+	font-size: 0.9rem;
+	color: #444;
+	margin-top: 5px;
+}
+
+h3 {
+	margin: 10px 0 5px;
+}
+
+nav > a {
+	margin-left: 30px;
+}
+
+nav > a:hover {
+    color: #ff6600; 
+}
